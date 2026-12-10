@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sudoku (8086 Assembly) demo</title>
+  <link rel="stylesheet" href="vendor/js-dos.css">
+  <link rel="stylesheet" href="../../css/theme.css">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../demo.css">
+  <style>
+    #dos { width: 100%; height: min(75vh, 560px); text-align: left; }
+    html, body { background: var(--bg) !important; }  /* js-dos.css resets these */
+    h1 { font-weight: 700; }
+  </style>
+  <script src="../../js/style-settings.js"></script>
+  <script src="../../js/theme-toggle.js"></script>
+</head>
+<body>
+  <main class="demo">
+    <p><a href="../../index.html">&larr; Back to portfolio</a></p>
+    <h1>Sudoku in 8086 Assembly</h1>
+    <p>This is the original program running in a DOS emulator. Press play and wait for the intro.
+       Then press <strong>&larr;</strong> and <strong>Enter</strong> to start, and pick a mode with the arrows and Enter.
+       R on the title screen shows the rules. A physical keyboard works best.</p>
+    <div id="dos"></div>
+    <p class="muted small">
+      <a href="https://github.com/BaberSilver/SudukoGame">Source code</a>.
+      Emulator: <a href="https://github.com/caiiiycuk/js-dos">js-dos</a> (GPL-2.0), a WebAssembly build of DOSBox.
+    </p>
+  </main>
+  <script src="vendor/js-dos.js"></script>
+  <script>
+    Dos(document.getElementById("dos"), {
+      url: "sudoku.jsdos",
+      pathPrefix: "vendor/emulators/",
+      noCloud: true,
+    });
+  </script>
+</body>
+</html>

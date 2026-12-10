@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Block Drop demo</title>
+  <link rel="stylesheet" href="../../css/theme.css">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../demo.css">
+  <script src="../../js/style-settings.js"></script>
+  <script src="../../js/theme-toggle.js"></script>
+</head>
+<body>
+  <main class="demo">
+    <p><a href="../../index.html">&larr; Back to portfolio</a></p>
+    <h1>Block Drop</h1>
+    <p>Arrows move and rotate, Down soft drops, Space hard drops, C holds, P pauses.</p>
+    <canvas id="game" width="480" height="560"></canvas>
+    <div class="controls">
+      <button class="button" id="start">Start</button>
+      <button class="button secondary" data-key="ArrowLeft">&larr;</button>
+      <button class="button secondary" data-key="ArrowRight">&rarr;</button>
+      <button class="button secondary" data-key="ArrowUp">Rotate</button>
+      <button class="button secondary" data-key="ArrowDown">&darr;</button>
+      <button class="button secondary" data-key="Space">Drop</button>
+      <button class="button secondary" data-key="KeyC">Hold</button>
+      <button class="button secondary" data-key="KeyP">Pause</button>
+    </div>
+    <p class="muted small">Browser version of the game rules. The
+       <a href="https://github.com/BaberSilver/Block_Drop">original is C++17 with SFML 3</a> and adds saved games, themes, music and rebindable keys.
+       An unofficial fan project, not affiliated with The Tetris Company.</p>
+  </main>
+  <script src="blockdrop.js"></script>
+</body>
+</html>

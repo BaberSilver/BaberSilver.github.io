@@ -1,0 +1,51 @@
+/* Movement and decoration. Each block is switched on in js/style-settings.js. */
+
+/* Always on: smooth change between styles */
+body, .card, .button, .page, nav { transition: background-color .3s, color .3s, border-color .3s, max-width .35s, padding .35s; }
+
+/* Coloured glow behind the top of the page, and a gradient name */
+body { background-image: radial-gradient(60rem 28rem at 15% -8rem, color-mix(in srgb, var(--fill) 22%, transparent), transparent 70%); background-repeat: no-repeat; }
+header h1 { background: linear-gradient(100deg, var(--text) 35%, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h2::after { content: ""; display: block; width: 3rem; height: 4px; margin-top: .35rem; border-radius: 4px; background: var(--fill); transition: width .6s .2s; }
+
+/* typing */
+.typing { font: 600 1.25rem var(--font-mono); color: var(--accent); min-height: 2rem; margin: .5rem 0; }
+.typing .caret { display: inline-block; width: .55ch; height: 1.1em; vertical-align: text-bottom; background: var(--fill); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* pop */
+.fx-pop .card { transition: transform .25s, box-shadow .25s, border-color .25s, background-color .3s; }
+.fx-pop .card:hover, .fx-pop .card:focus-within { transform: translateY(-6px) scale(1.015); border-color: var(--accent); box-shadow: 0 14px 30px -12px color-mix(in srgb, var(--fill) 55%, transparent); }
+.fx-pop .button, .fx-pop .chip { transition: transform .15s, background-color .2s; }
+.fx-pop .button:hover, .fx-pop .chip:hover { transform: translateY(-2px) scale(1.05); }
+.fx-pop .tags li { transition: transform .15s, color .15s, border-color .15s; }
+.fx-pop .tags li:hover { transform: scale(1.1); color: var(--accent); border-color: var(--accent); }
+
+/* reveal */
+.reveal:not(.shown) { opacity: 0; }
+.reveal:not(.shown)::after { width: 0; }
+.reveal.shown { animation: rise .6s ease-out var(--delay, 0s) backwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(24px) scale(.97); } }
+
+/* stickyMenu */
+.fx-stickyMenu nav { position: sticky; top: 0; z-index: 5; }
+nav.stuck { background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); padding-block: .35rem; font-size: .9rem; }
+nav a { text-decoration: none; font-weight: 600; border-bottom: 2px solid transparent; }
+nav a:hover, nav a.active { border-bottom-color: var(--fill); }
+
+/* progressBar */
+.progress { position: fixed; inset: 0 0 auto 0; height: 3px; background: var(--fill); transform-origin: left; transform: scaleX(0); z-index: 20; }
+
+/* projectFilter */
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: var(--gap); }
+.chip { border: 1px solid var(--border); border-radius: 99px; background: var(--surface); color: var(--text); padding: .3rem .9rem; font: 600 .85rem var(--font-body); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--fill); color: var(--fill-text); border-color: var(--fill); }
+.card[hidden] { display: none; }
+.card.enter { animation: rise .35s ease-out backwards; }
+
+/* Visitors who ask their device for less motion get a still page. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .reveal:not(.shown) { opacity: 1; }
+  .fx-pop .card:hover, .fx-pop .button:hover { transform: none; }
+}

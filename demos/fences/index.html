@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fences demo</title>
+  <link rel="stylesheet" href="../../css/theme.css">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../demo.css">
+  <script src="../../js/style-settings.js"></script>
+  <script src="../../js/theme-toggle.js"></script>
+</head>
+<body>
+  <main class="demo">
+    <p><a href="../../index.html">&larr; Back to portfolio</a></p>
+    <h1>Fences</h1>
+    <p>You are <strong style="color:#1e64dc">blue</strong>: connect left to right.
+       The computer is <strong style="color:#d22828">red</strong>: it connects top to bottom. Click between two dots.</p>
+    <div class="controls">
+      <label>Board <select id="size"><option value="3">3 x 3</option><option value="5" selected>5 x 5</option><option value="10">10 x 10</option></select></label>
+      <button class="button" id="new">New game</button>
+    </div>
+    <p class="message" id="message" aria-live="polite"></p>
+    <canvas id="game" width="600" height="600"></canvas>
+    <p class="muted small">Browser version of the rules and minimax AI. The
+       <a href="https://github.com/BaberSilver/Fences-Game">original is Python with pygame</a>.</p>
+  </main>
+  <script src="fences.js"></script>
+</body>
+</html>

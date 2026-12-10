@@ -1,0 +1,5 @@
+js-dos 8.5.4 (npm package "js-dos"), license GPL-2.0.
+Source: https://github.com/caiiiycuk/js-dos
+Emulator source: https://github.com/caiiiycuk/emulators
+License text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+These files are unmodified copies from the npm package.

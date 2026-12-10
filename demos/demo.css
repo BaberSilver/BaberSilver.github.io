@@ -1,0 +1,17 @@
+/* Shared by the demo pages. Colours come from ../css/theme.css. */
+.demo { max-width: var(--page-width); margin: 0 auto; padding: 1.25rem; text-align: center; }
+.demo h1 { font-size: 2rem; }
+.controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .75rem; margin: 1rem 0; }
+.controls select { font: inherit; padding: .3rem; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); }
+.message { min-height: 1.6em; font-weight: 600; }
+canvas { max-width: 100%; border-radius: var(--radius); touch-action: manipulation; }
+
+.boards { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; }
+.bingo-grid { display: grid; gap: 4px; }
+.bingo-grid button { width: clamp(30px, 8vw, 52px); aspect-ratio: 1; padding: 0; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); font: 600 1rem var(--font-body); cursor: pointer; }
+.bingo-grid button.marked { background: var(--border); color: var(--muted); text-decoration: line-through; }
+.bingo-grid button.line { background: var(--fill); color: var(--fill-text); }
+.bingo-grid button:disabled { cursor: default; }
+
+pre { text-align: left; overflow: auto; max-height: 26rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; font: .85rem/1.5 var(--font-mono); margin: 0; }
+.columns { display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }

@@ -1,0 +1,118 @@
+/* =========================================================
+   THEME: the colours, fonts and sizes behind each style.
+   Pick which one is used in js/style-settings.js.
+   Colours are written light-dark(colour in light mode, colour in dark mode).
+   ========================================================= */
+
+:root {
+  color-scheme: light dark;
+
+  /* Fonts */
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", Impact, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --radius: 0px; /* bigger = rounder corners */
+}
+
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+/* ---------- Colour schemes ----------
+   bg: page   surface: cards   accent: links and headings
+   fill / fill-text: solid buttons and the writing on them
+   To add one: copy a block, rename it, and add the name to CHOICES in js/theme-toggle.js. */
+
+:root, :root[data-palette="blue"] {
+  --bg: light-dark(#eaf4ff, #03123d);
+  --surface: light-dark(#ffffff, #082066);
+  --text: light-dark(#04123a, #ffffff);
+  --muted: light-dark(#3f5686, #a9c6ff);
+  --border: light-dark(#bcd6f5, #1b45a8);
+  --accent: light-dark(#0047c2, #5ee6ff);
+  --fill: light-dark(#005be0, #35d8ff);
+  --fill-text: light-dark(#ffffff, #02103a);
+}
+
+:root[data-palette="yellow"] {
+  --bg: light-dark(#fffbea, #121005);
+  --surface: light-dark(#ffffff, #1e1a0a);
+  --text: light-dark(#1f1b0a, #fbf6df);
+  --muted: light-dark(#6b6342, #bdb48c);
+  --border: light-dark(#efe3ae, #423918);
+  --accent: light-dark(#7a5900, #ffd633);
+  --fill: #ffcc00;
+  --fill-text: #1a1400;
+}
+
+:root[data-palette="red"] {
+  --bg: light-dark(#fff5f5, #160a0b);
+  --surface: light-dark(#ffffff, #231113);
+  --text: light-dark(#2a1113, #fdecec);
+  --muted: light-dark(#7a5557, #c9a3a5);
+  --border: light-dark(#f2d3d5, #4a2327);
+  --accent: light-dark(#c0152a, #ff7b86);
+  --fill: light-dark(#d11a30, #ff5a68);
+  --fill-text: light-dark(#ffffff, #200406);
+}
+
+:root[data-palette="green"] {
+  --bg: light-dark(#f2fbf5, #07130c);
+  --surface: light-dark(#ffffff, #0f2016);
+  --text: light-dark(#0f2418, #e6f7ec);
+  --muted: light-dark(#4d6b59, #98bba6);
+  --border: light-dark(#cfe8d8, #1f3d2a);
+  --accent: light-dark(#0f7a3d, #4fe08a);
+  --fill: light-dark(#118442, #3fd67d);
+  --fill-text: light-dark(#ffffff, #04170b);
+}
+
+:root[data-palette="mono"] {
+  --bg: light-dark(#ffffff, #000000);
+  --surface: light-dark(#ffffff, #0f0f0f);
+  --text: light-dark(#000000, #ffffff);
+  --muted: light-dark(#555555, #aaaaaa);
+  --border: light-dark(#111111, #5a5a5a);
+  --accent: light-dark(#000000, #ffffff);
+  --fill: light-dark(#000000, #ffffff);
+  --fill-text: light-dark(#ffffff, #000000);
+  --shadow: light-dark(#a6a6a6, #666666); /* behind the big name; must differ from --text */
+}
+
+/* ---------- Layouts ---------- */
+
+:root, :root[data-layout="comfortable"] {
+  --page-width: 1000px;
+  --gap: 1rem;
+  --section-space: 3.5rem;
+  --card-min-width: 280px; /* bigger = fewer cards per row */
+  --card-padding: 1.2rem;
+  --font-size: 16px;
+}
+:root[data-layout="compact"] {
+  --page-width: 880px;
+  --gap: .6rem;
+  --section-space: 2rem;
+  --card-min-width: 220px;
+  --card-padding: .75rem;
+  --font-size: 14.5px;
+}
+:root[data-layout="wide"] {
+  --page-width: 1400px;
+  --gap: 1.4rem;
+  --section-space: 4.5rem;
+  --card-min-width: 340px;
+  --card-padding: 1.6rem;
+  --font-size: 17px;
+}
+
+:root[data-palette="copper"] {
+  --bg: light-dark(#faf6f1, #000000);
+  --surface: light-dark(#ffffff, #121110);
+  --text: light-dark(#1d1916, #f7f4f0);
+  --muted: light-dark(#6d645c, #a8a19a);
+  --border: light-dark(#e6dbd0, #2e2a27);
+  --accent: light-dark(#95561f, #e0a06a);
+  --fill: light-dark(#a8642a, #e0a06a);
+  --fill-text: light-dark(#ffffff, #1c0f03);
+}
