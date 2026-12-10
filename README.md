@@ -1,81 +1,56 @@
-# Portfolio
+# Muhammad Baber Ali: Portfolio
 
-Plain HTML, CSS and JavaScript. No install and no build step.
+**Visit it: <https://babersilver.github.io>**
 
-## See it on your computer
+[![The home page of the portfolio](screenshot.png)](https://babersilver.github.io)
 
-Run this inside the `portfolio` folder, then open <http://localhost:8000>:
+I am a BS Computer Science student at FAST-NUCES Lahore, looking for internships in software development, backend, web, mobile, game development, compilers and security. This site shows my projects, and several of them run right in your browser.
+
+## Try the demos
+
+| Demo | What you are running | Source |
+|---|---|---|
+| [C-- compiler playground](https://babersilver.github.io/demos/compiler/) | My C++ compiler and interpreter, built to WebAssembly. Write your own program and see its tokens, syntax tree, three-address code and output. | [Compiler_C--](https://github.com/BaberSilver/Compiler_C--) |
+| [Sudoku](https://babersilver.github.io/demos/sudoku/) | The original 8086 Assembly program in a DOS emulator | [SudukoGame](https://github.com/BaberSilver/SudukoGame) |
+| [Block Drop](https://babersilver.github.io/demos/blockdrop/) | A JavaScript version of my C++ game | [Block_Drop](https://github.com/BaberSilver/Block_Drop) |
+| [Bingo](https://babersilver.github.io/demos/bingo/) | A JavaScript version of my C++ game, with a computer opponent | [Bingo_Game](https://github.com/BaberSilver/Bingo_Game) |
+| [Fences](https://babersilver.github.io/demos/fences/) | A JavaScript version of my Python game, with its minimax AI | [Fences-Game](https://github.com/BaberSilver/Fences-Game) |
+
+## About the site
+
+- Plain HTML, CSS and JavaScript, with no framework and no build step
+- Choose your own colour, light or dark mode, and layout from the **Style** menu
+- Filter projects by area
+- Works on phones, and stays still if your device asks for reduced motion
+- Hosted on GitHub Pages
+
+## Run it locally
 
 ```bash
+git clone https://github.com/BaberSilver/BaberSilver.github.io.git
+cd BaberSilver.github.io
 python3 -m http.server 8000
 ```
 
-Use the server rather than double-clicking `index.html`: the Sudoku demo does not load from a `file://` address.
+Then open <http://localhost:8000>.
 
-## Where to change things
+## Project layout
 
-| I want to change | Edit |
+| Path | Contents |
 |---|---|
-| Text, links, projects, skills, education, certificates | `js/content.js` |
-| Order of sections, or hide one | `sections` list in `js/content.js` |
-| **Which** colour scheme, mode, layout and animations are used | `js/style-settings.js` |
-| The colours, fonts and sizes of each scheme and layout | `css/theme.css` |
-| The slanted shapes, big italics and card slide | `css/slash.css` |
-| How the animations look and how fast they are | `css/effects.css`, `js/effects.js` |
-| Words typed after "I build", and project filter buttons | `typingWords` and `filters` in `js/content.js` |
-| The "Style" menu | `js/theme-toggle.js` (its look is `.style-menu` in `css/style.css`) |
-| Layout (how things are arranged) | `css/style.css` |
-| How a section is built, or add a new kind of section | `SECTIONS` in `js/main.js` |
-| Browser tab title, search description, tab icon | `index.html` |
+| `index.html` | The home page |
+| `js/content.js` | All the text and projects |
+| `js/style-settings.js` | Default colour, mode, layout and effects |
+| `css/` | Colours, layout and animations |
+| `demos/` | One folder for each demo |
 
-Save the file and refresh the browser.
+## Credits
 
-### Add a project
+- The Sudoku demo uses [js-dos](https://github.com/caiiiycuk/js-dos) (GPL-2.0); see [its notice](demos/sudoku/vendor/NOTICE.txt).
+- The compiler is built with [Emscripten](https://emscripten.org/).
+- The visual style is inspired by the menus of Persona 3 Reload.
+- Block Drop is an unofficial fan project, not affiliated with The Tetris Company.
 
-Copy a block inside `projects` in `js/content.js`:
+## Contact
 
-```js
-{
-  title: "My new project",
-  year: "2027",
-  tags: ["React"],
-  text: "One or two sentences about what it does.",
-  code: "https://github.com/BaberSilver/my-repo",
-  demo: "https://my-project.example.com",   // optional
-},
-```
-
-### Show your email
-
-Set `links.email` in `js/content.js`. It becomes visible to everyone, including spam bots.
-
-### Offer your resume for download
-
-Anything in this folder becomes public once deployed, so first make a copy of the PDF without your phone number.
-
-1. Save it as `portfolio/resume.pdf`.
-2. In `js/main.js`, under the LinkedIn button, add `link("resume.pdf", "Resume", "button secondary"),`.
-
-### If the page goes blank
-
-It is almost always a missing comma, quote or bracket in `content.js`. Press F12 and open **Console**: the error names the file and line.
-
-## Demos
-
-| Demo | What it is |
-|---|---|
-| Block Drop, Bingo, Fences | JavaScript versions of your game logic (the originals are C++ and Python) |
-| Sudoku | Your original Assembly program running in js-dos, a DOS emulator |
-| C-- compiler | Your real C++ compiler built to WebAssembly; visitors write and run their own code |
-
-Changing a game's original repository does not change its browser demo.
-
-### Updating the compiler demo
-
-After changing the `Compiler_C--` repository, push it to GitHub, install [Emscripten](https://emscripten.org/docs/getting_started/downloads.html) and run `sh demos/compiler/build.sh`.
-
-The files in `demos/sudoku/vendor/` are js-dos (GPL-2.0). Keep `NOTICE.txt` with them.
-
-## Putting it online
-
-See [DEPLOY.md](DEPLOY.md).
+[GitHub](https://github.com/BaberSilver) · [LinkedIn](https://www.linkedin.com/in/baber-ali-dev/)
