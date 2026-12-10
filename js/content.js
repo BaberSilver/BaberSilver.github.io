@@ -20,7 +20,19 @@ const CONTENT = {
 
   githubUser: "BaberSilver", // used for the live repository list
 
-  sections: ["about", "projects", "skills", "education", "certificates", "repos"],
+  sections: ["about", "projects", "skills", "education", "certificates", "repos", "contact"],
+
+  // Words on the moving strip under the opening.
+  ticker: ["Open to internships", "Backend", "Web", "Mobile", "Games", "Compilers", "Security"],
+
+  // The closing section.
+  contact: {
+    title: "Your move.",
+    text: "If you have an internship in any of these areas, I would like to hear about it.",
+  },
+
+  // Words and phrases picked out in colour in the About text (write them exactly as they appear).
+  highlights: ["FAST-NUCES Lahore", "web apps", "mobile apps", "games", "compiler", "compilers", "ransomware early-warning tool", "internships"],
 
   about:
     "I am a BS Computer Science student at FAST-NUCES Lahore. I have built web apps with " +
@@ -38,8 +50,50 @@ const CONTENT = {
     Security: ["Security"],
   },
 
+  // image: picture on the card (leave it out to show the project's initial instead).
   // demo: path to a playable page.  code: link to the repository.  Either can be left out.
   projects: [
+    {
+      title: "C-- Compiler and Interpreter",
+      year: "2026",
+      tags: ["C++", "Compilers"],
+      text: "Lexer, LL(1) parser, semantic analysis, three-address code and an interpreter.",
+      demo: "demos/compiler/",
+      image: "img/compiler.jpg",
+      code: "https://github.com/BaberSilver/Compiler_C--",
+    },
+    {
+      title: "Block Drop",
+      tags: ["C++17", "SFML", "Game"],
+      text: "Falling-block puzzle game with hold, ghost piece, saved games and themes.",
+      demo: "demos/blockdrop/",
+      image: "img/blockdrop.jpg",
+      code: "https://github.com/BaberSilver/Block_Drop",
+    },
+    {
+      title: "Bingo",
+      tags: ["C++", "SFML", "Game"],
+      text: "Two-player Bingo with a computer opponent, online play and unit tests.",
+      demo: "demos/bingo/",
+      image: "img/bingo.jpg",
+      code: "https://github.com/BaberSilver/Bingo_Game",
+    },
+    {
+      title: "Fences",
+      tags: ["Python", "pygame", "Game AI"],
+      text: "Board game against a computer that uses minimax with alpha-beta pruning.",
+      demo: "demos/fences/",
+      image: "img/fences.jpg",
+      code: "https://github.com/BaberSilver/Fences-Game",
+    },
+    {
+      title: "Sudoku",
+      tags: ["8086 Assembly", "DOS"],
+      text: "Sudoku written in Assembly. The demo runs the original program in a DOS emulator.",
+      demo: "demos/sudoku/",
+      image: "img/sudoku.jpg",
+      code: "https://github.com/BaberSilver/SudukoGame",
+    },
     {
       title: "Kora: Smart Travel Planning and Assistance System",
       year: "2026",
@@ -52,14 +106,6 @@ const CONTENT = {
       tags: ["Python", "Security"],
       text: "Detects ransomware-like file behaviour on Windows, freezes the program and restores files from backups. Team project with Ahmed Nasir and Abdur Rehman, tested in a VM only.",
       code: "https://github.com/BaberSilver/RansomSentinel",
-    },
-    {
-      title: "C-- Compiler and Interpreter",
-      year: "2026",
-      tags: ["C++", "Compilers"],
-      text: "Lexer, LL(1) parser, semantic analysis, three-address code and an interpreter.",
-      demo: "demos/compiler/",
-      code: "https://github.com/BaberSilver/Compiler_C--",
     },
     {
       title: "Car Rental System Website",
@@ -78,34 +124,6 @@ const CONTENT = {
       tags: ["React Native", "Expo", "SQLite"],
       text: "Habit tracker with routines, streaks, insights and encrypted local storage.",
       code: "https://github.com/BaberSilver/habitTrack",
-    },
-    {
-      title: "Block Drop",
-      tags: ["C++17", "SFML", "Game"],
-      text: "Falling-block puzzle game with hold, ghost piece, saved games and themes.",
-      demo: "demos/blockdrop/",
-      code: "https://github.com/BaberSilver/Block_Drop",
-    },
-    {
-      title: "Bingo",
-      tags: ["C++", "SFML", "Game"],
-      text: "Two-player Bingo with a computer opponent, online play and unit tests.",
-      demo: "demos/bingo/",
-      code: "https://github.com/BaberSilver/Bingo_Game",
-    },
-    {
-      title: "Fences",
-      tags: ["Python", "pygame", "Game AI"],
-      text: "Board game against a computer that uses minimax with alpha-beta pruning.",
-      demo: "demos/fences/",
-      code: "https://github.com/BaberSilver/Fences-Game",
-    },
-    {
-      title: "Sudoku",
-      tags: ["8086 Assembly", "DOS"],
-      text: "Sudoku written in Assembly. The demo runs the original program in a DOS emulator.",
-      demo: "demos/sudoku/",
-      code: "https://github.com/BaberSilver/SudukoGame",
     },
     {
       title: "Health and Fitness Tracking App",

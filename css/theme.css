@@ -8,7 +8,7 @@
   color-scheme: light dark;
 
   /* Fonts */
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-body: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-heading: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", Impact, sans-serif;
   --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
 
@@ -87,7 +87,7 @@
   --section-space: 3.5rem;
   --card-min-width: 280px; /* bigger = fewer cards per row */
   --card-padding: 1.2rem;
-  --font-size: 16px;
+  --font-size: 17.5px;
 }
 :root[data-layout="compact"] {
   --page-width: 880px;
@@ -95,7 +95,7 @@
   --section-space: 2rem;
   --card-min-width: 220px;
   --card-padding: .75rem;
-  --font-size: 14.5px;
+  --font-size: 15.5px;
 }
 :root[data-layout="wide"] {
   --page-width: 1400px;
@@ -103,7 +103,7 @@
   --section-space: 4.5rem;
   --card-min-width: 340px;
   --card-padding: 1.6rem;
-  --font-size: 17px;
+  --font-size: 18.5px;
 }
 
 :root[data-palette="copper"] {

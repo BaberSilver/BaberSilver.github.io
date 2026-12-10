@@ -32,7 +32,7 @@
       node.style.setProperty("--delay", `${(i % 3) * 0.1}s`);
       watcher.observe(node);
     };
-    const selector = "section h2, section > p, section .card, section .row, section li:not(.card li)";
+    const selector = "section h2, section > p, section .card, section .row, section .about-box, #certificates li";
     document.querySelectorAll(selector).forEach(watch);
     // The GitHub list arrives later, so watch for it too.
     new MutationObserver((changes) => changes.forEach((c) =>

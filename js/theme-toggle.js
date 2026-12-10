@@ -23,6 +23,7 @@
     else root.dataset.mode = current.mode;
   }
   apply(); // before the page draws, so there is no flash
+  if (STYLE.sectionNumbers) root.classList.add("numbered");
   for (const [name, on] of Object.entries(STYLE.effects)) if (on) root.classList.add(`fx-${name}`);
 
   if (!STYLE.showStyleMenu) return;

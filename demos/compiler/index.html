@@ -6,13 +6,10 @@
   <title>C-- compiler playground</title>
   <link rel="stylesheet" href="../../css/theme.css">
   <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@1,800&display=swap">
+  <link rel="stylesheet" href="../../css/slash.css">
   <link rel="stylesheet" href="../demo.css">
-  <style>
-    textarea { width: 100%; min-height: 20rem; resize: vertical; padding: 1rem; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); font: .9rem/1.5 var(--font-mono); white-space: pre; }
-    .columns h3, details { text-align: left; }
-    details { margin-top: var(--gap); }
-    summary { cursor: pointer; font-weight: 600; margin-bottom: .4rem; }
-  </style>
+  <link rel="stylesheet" href="editor.css">
   <script src="../../js/style-settings.js"></script>
   <script src="../../js/theme-toggle.js"></script>
 </head>
@@ -27,7 +24,13 @@
       <button class="button" id="run">Run (Ctrl+Enter)</button>
     </div>
     <div class="columns">
-      <div><h3><label for="source">Your program</label></h3><textarea id="source" spellcheck="false" autocapitalize="off"></textarea></div>
+      <div><h3><label for="source">Your program</label></h3><div class="editor">
+          <pre class="gutter" id="gutter" aria-hidden="true"></pre>
+          <div class="code">
+            <pre class="paint" id="paint" aria-hidden="true"></pre>
+            <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off"></textarea>
+          </div>
+        </div></div>
       <div><h3>Result</h3><pre id="result" aria-live="polite"></pre></div>
     </div>
     <details>
@@ -40,13 +43,15 @@
         <li>Define a function before using it. <code>main</code> is optional.</li>
       </ul>
     </details>
-    <details><summary>1. Tokens</summary><pre id="tokens"></pre></details>
-    <details><summary>2. Syntax tree</summary><pre id="tree"></pre></details>
-    <details open><summary>3. Three-address code</summary><pre id="tac"></pre></details>
-    <details><summary>4. Symbol table</summary><pre id="symbols"></pre></details>
-    <details><summary>5. Global variables after running</summary><pre id="globals"></pre></details>
+    <details><summary>1. Tokens</summary><div id="tokens"></div></details>
+    <details open><summary>2. Syntax tree</summary><div id="tree"></div></details>
+    <details open><summary>3. Three-address code</summary><div id="tac"></div></details>
+    <details><summary>4. Symbol table</summary><div id="symbols"></div></details>
+    <details><summary>5. Memory after running</summary><div id="globals"></div></details>
   </main>
   <script src="samples.js"></script>
+  <script src="highlight.js"></script>
+  <script src="views.js"></script>
   <script src="editor.js"></script>
 </body>
 </html>

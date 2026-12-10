@@ -20,7 +20,7 @@ I am a BS Computer Science student at FAST-NUCES Lahore, looking for internships
 
 - Plain HTML, CSS and JavaScript, with no framework and no build step
 - Choose your own colour, light or dark mode, and layout from the **Style** menu
-- Filter projects by area
+- Filter projects by area, with screenshots of the demos on the cards
 - Works on phones, and stays still if your device asks for reduced motion
 - Hosted on GitHub Pages
 
@@ -43,6 +43,7 @@ Then open <http://localhost:8000>.
 | `js/style-settings.js` | Default colour, mode, layout and effects |
 | `css/` | Colours, layout and animations |
 | `demos/` | One folder for each demo |
+| `img/` | Pictures shown on the project cards |
 
 ## Credits
 
