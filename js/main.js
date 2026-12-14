@@ -148,7 +148,7 @@ const SECTIONS = {
         el("p", {}, p.text),
         tagList(p.tags),
         el("div", { class: "actions" },
-          p.demo && link(p.demo, "Play demo", "button"),
+          p.demo && link(p.demo, p.demoLabel || "Play demo", "button"),
           p.code && link(p.code, "Code", "button secondary")))));
     return el("div", {}, STYLE.effects.projectFilter && filterBar(grid), grid);
   }],

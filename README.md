@@ -11,6 +11,7 @@ I am a BS Computer Science student at FAST-NUCES Lahore, looking for internships
 | Demo | What you are running | Source |
 |---|---|---|
 | [C-- compiler playground](https://babersilver.github.io/demos/compiler/) | My C++ compiler and interpreter, built to WebAssembly. Write your own program with colour highlighting, then see its tokens, a drawn syntax tree, three-address code, symbol table and memory. Errors mark the faulty line. | [Compiler_C--](https://github.com/BaberSilver/Compiler_C--) |
+| [Shajra](https://shajra-family.netlify.app) | A private family tree app that works offline. Search a name to see how that person is related to you, in English or Urdu. | [Shajra](https://github.com/BaberSilver/Shajra) |
 | [Sudoku](https://babersilver.github.io/demos/sudoku/) | The original 8086 Assembly program in a DOS emulator | [SudukoGame](https://github.com/BaberSilver/SudukoGame) |
 | [Block Drop](https://babersilver.github.io/demos/blockdrop/) | A JavaScript version of my C++ game | [Block_Drop](https://github.com/BaberSilver/Block_Drop) |
 | [Bingo](https://babersilver.github.io/demos/bingo/) | A JavaScript version of my C++ game, with a computer opponent | [Bingo_Game](https://github.com/BaberSilver/Bingo_Game) |

@@ -51,7 +51,7 @@ const CONTENT = {
   },
 
   // image: picture on the card (leave it out to show the project's initial instead).
-  // demo: path to a playable page.  code: link to the repository.  Either can be left out.
+  // demo: path or URL of a playable page (demoLabel changes the button text, default "Play demo").  code: link to the repository.  Either can be left out.
   projects: [
     {
       title: "C-- Compiler and Interpreter",
@@ -61,6 +61,16 @@ const CONTENT = {
       demo: "demos/compiler/",
       image: "img/compiler.jpg",
       code: "https://github.com/BaberSilver/Compiler_C--",
+    },
+    {
+      title: "Shajra",
+      year: "2026",
+      tags: ["React", "TypeScript", "PWA", "IndexedDB"],
+      text: "A private family registry that works offline and can be installed like an app. Search a name to see how that person is related to you, in English or Urdu. Everything stays on your device.",
+      demo: "https://shajra-family.netlify.app",
+      demoLabel: "Open app",
+      image: "img/shajra.jpg",
+      code: "https://github.com/BaberSilver/Shajra",
     },
     {
       title: "Block Drop",
