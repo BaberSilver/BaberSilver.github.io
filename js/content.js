@@ -48,6 +48,7 @@ const CONTENT = {
     Games: ["Game", "Game AI", "DOS"],
     Compilers: ["Compilers"],
     Security: ["Security"],
+    Science: ["Simulation"],
   },
 
   // image: picture on the card (leave it out to show the project's initial instead).
@@ -71,6 +72,14 @@ const CONTENT = {
       demoLabel: "Open app",
       image: "img/shajra.jpg",
       code: "https://github.com/BaberSilver/Shajra",
+    },
+    {
+      title: "2D Fluid Flow Simulator",
+      year: "2026",
+      tags: ["Fortran", "Simulation"],
+      text: "Lattice Boltzmann fluid simulator written in Fortran to learn the language. It shows vortices shedding behind a cylinder, and its Strouhal number of 0.174 is close to the published 0.16 to 0.17. A lid-driven cavity case matches a published reference at one point.",
+      image: "img/fluid.jpg",
+      code: "https://github.com/BaberSilver/2D-fluid-flow-simulator",
     },
     {
       title: "Block Drop",
@@ -145,7 +154,7 @@ const CONTENT = {
   ],
 
   skills: {
-    "Languages": ["C++", "Java", "Python", "TypeScript / JavaScript", "SQL", "8086 Assembly"],
+    "Languages": ["C++", "Java", "Python", "TypeScript / JavaScript", "SQL", "8086 Assembly", "Fortran"],
     "Web and mobile": ["React", "Next.js", "Node.js", "NestJS", "React Native", "Android (Java, XML)"],
     "Data and services": ["MSSQL", "Supabase", "Firebase", "SQLite"],
     "AI and ML (coursework)": ["scikit-learn", "PyTorch", "TensorFlow / Keras", "Pandas"],
