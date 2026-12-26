@@ -78,6 +78,8 @@ const CONTENT = {
       year: "2026",
       tags: ["Fortran", "Simulation"],
       text: "Lattice Boltzmann fluid simulator written in Fortran to learn the language. It shows vortices shedding behind a cylinder, and its Strouhal number of 0.174 is close to the published 0.16 to 0.17. A lid-driven cavity case matches a published reference at one point.",
+      demo: "demos/fluid/",
+      demoLabel: "Watch video",
       image: "img/fluid.jpg",
       code: "https://github.com/BaberSilver/2D-fluid-flow-simulator",
     },

@@ -29,3 +29,5 @@ pre { text-align: left; overflow: auto; max-height: 26rem; background: var(--sur
 canvas { border: 3px solid var(--fill); box-shadow: 12px 12px 0 color-mix(in srgb, var(--fill) 35%, transparent); }
 .demo pre { border: 0; border-left: 6px solid var(--fill); }
 @media (prefers-reduced-motion: reduce) { .bingo-grid button:enabled:hover { transform: none; } }
+
+video { display: block; max-width: 100%; height: auto; margin: 1rem 0; border: 3px solid var(--fill); }

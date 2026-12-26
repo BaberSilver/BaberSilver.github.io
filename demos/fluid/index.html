@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2D fluid flow simulator</title>
+  <link rel="stylesheet" href="../../css/theme.css">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@1,800&display=swap">
+  <link rel="stylesheet" href="../../css/slash.css">
+  <link rel="stylesheet" href="../demo.css">
+  <script src="../../js/style-settings.js"></script>
+  <script src="../../js/theme-toggle.js"></script>
+</head>
+<body>
+  <main class="demo">
+    <p><a href="../../index.html">&larr; Back to portfolio</a></p>
+    <h1>2D fluid flow simulator</h1>
+    <p>Flow past a cylinder at <strong>Re = 100</strong>, simulated with the lattice Boltzmann method
+       (D2Q9, BGK collision) in Fortran. Vortices peel off alternately behind the disc and form a von K&aacute;rm&aacute;n vortex street.
+       Colour shows the flow speed, from time step 10100 to 20000 on a 400 &times; 200 grid.</p>
+    <video controls loop muted playsinline preload="metadata" poster="poster.jpg" src="vortex.mp4">
+      Your browser cannot play this video.
+    </video>
+    <p>The Strouhal number of the shedding is <strong>0.174</strong>; published values for open flow at this Reynolds number are about 0.16 to 0.17.</p>
+    <p class="muted small">This is a recording of the simulation, not a live run: the program is Fortran and takes several minutes to compute.
+       <a href="https://github.com/BaberSilver/2D-fluid-flow-simulator">Source code and the lid-driven cavity case</a>.</p>
+  </main>
+</body>
+</html>
