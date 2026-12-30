@@ -204,6 +204,8 @@ async function loadRepos(box) {
 }
 
 function render() {
+  // The logo file named in content.js is used by the page background and the Contact section.
+  if (CONTENT.logo && CONTENT.logo.image) document.documentElement.style.setProperty("--logo", `url("${new URL(CONTENT.logo.image, document.baseURI).href}")`);
   const { links } = CONTENT;
   document.getElementById("hero").append(
     el("p", { class: "status" }, CONTENT.status),

@@ -88,6 +88,8 @@ header .muted::before { content: "\25C6"; color: var(--accent); margin-right: .5
 #certificates a:hover::after { color: inherit; }
 
 .closing > p:not(.big) { font-size: 1.2em; font-weight: 600; }
+.closing-logo { width: clamp(9rem, 28vw, 15rem); aspect-ratio: 1; margin: 0 0 1.2rem; background: var(--fill);
+  -webkit-mask: url("../img/logo.png") center / contain no-repeat; mask: url("../img/logo.png") center / contain no-repeat; mask-mode: luminance; }
 
 /* ---------- skill row hint and button ---------- */
 .band-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .6rem; }
@@ -96,3 +98,16 @@ header .muted::before { content: "\25C6"; color: var(--accent); margin-right: .5
 
 /* ---------- menu: wrap on wide screens so no link is hidden ---------- */
 @media (min-width: 700px) { nav.page { flex-wrap: wrap; row-gap: .2rem; } }
+
+:root body::before{
+  content : "";
+  position : fixed;
+  inset : 0;
+  z-index : -1;
+  pointer-events : none;
+  background : var(--fill);
+  opacity : 0.2;
+  -webkit-mask : url("../img/logo.png") center / min(80vmin,760px) no-repeat;
+  mask : url("../img/logo.png") center / min(80vmin,760px) no-repeat;
+  mask-mode : luminance;
+}
